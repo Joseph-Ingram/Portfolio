@@ -372,6 +372,20 @@ main {
 .project > .card-meta { margin-bottom: $s-2; }
 .project h1 { margin-bottom: $s-2; }
 .project .lede { margin-bottom: $s-4; }
+.project h2 { margin-top: $s-6; }
+.project h3 { margin-top: $s-5; }
+.project > p > img {
+  display: block;
+  border-radius: 4px;
+  margin: $s-4 0;
+}
+.project li + li { margin-top: $s-1; }
+.project table { table-layout: fixed; }
+.project mjx-container[display="true"] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  margin: $s-3 0;
+}
 
 .project-hero {
   width: min(#{$wide}, 92vw);

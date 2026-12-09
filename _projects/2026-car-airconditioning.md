@@ -3,6 +3,7 @@ layout: project
 title: Simplified Automobile Air-conditioning System
 description: Thermodynamics Project
 technologies:
+    - Thermodynamics
 featured: false   # change to true to always show this project on your home page
 image: assets/images/car-ac.png
 imagealt: Diagram of the main components and refrigerant flow in a car air-conditioning system
